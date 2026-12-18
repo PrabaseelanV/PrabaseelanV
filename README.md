@@ -12,10 +12,10 @@ Python · pandas · NumPy · scikit-learn · statsmodels · Matplotlib · Excel 
 
 ## Selected academic research
 
-- Canadian Consumer Credit Share Forecasting
-- Market-Neutral Portfolio Construction & Risk Analysis
+- [Canadian Consumer Credit Share Forecasting](https://github.com/PrabaseelanV/Canadian-Consumer-Credit-Forecasting)
+- [Market-Neutral Portfolio Construction & Risk Analysis](https://github.com/PrabaseelanV/Market-Neutral-Portfolio-Risk-Analysis)
 - Earnings Announcement Event Study
-- Derivatives & Foreign Exchange Risk Management
+- [Derivatives & Foreign Exchange Risk Management](https://github.com/PrabaseelanV/Derivatives-Foreign-Exchange-Risk-Management)
 - Airline Customer Satisfaction Analytics
 
 ## Applied Machine Learning Portfolio
