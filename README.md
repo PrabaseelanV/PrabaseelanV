@@ -22,7 +22,7 @@ Python · pandas · NumPy · scikit-learn · statsmodels · Matplotlib · Excel 
 
 Explore my graduate-level projects in predictive modelling, classification, clustering, model validation, explainable AI and natural language processing.
 
-[AI Programming & Machine Learning Repository](https://github.com/PrabaseelanV/MBAI5310G-AI-Programming-Prabaseelan-Vettivelu)
+[Explore Applied Machine Learning Portfolio](https://github.com/PrabaseelanV/Applied-Machine-Learning-Portfolio)
 
 ## Connect with me
 
