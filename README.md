@@ -16,7 +16,7 @@ Python · pandas · NumPy · scikit-learn · statsmodels · Matplotlib · Excel 
 - [Market-Neutral Portfolio Construction & Risk Analysis](https://github.com/PrabaseelanV/Market-Neutral-Portfolio-Risk-Analysis)
 - [Earnings Announcement Event Study](https://github.com/PrabaseelanV/Earnings-Announcement-Event-Study)
 - [Derivatives & Foreign Exchange Risk Management](https://github.com/PrabaseelanV/Derivatives-Foreign-Exchange-Risk-Management)
-- Airline Customer Satisfaction Analytics
+- [Airline Customer Satisfaction & Operational Performance Analytics](https://github.com/PrabaseelanV/Airline-Customer-Satisfaction-Analytics)
 
 ## Applied Machine Learning Portfolio
 
