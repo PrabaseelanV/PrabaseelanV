@@ -14,7 +14,7 @@ Python · pandas · NumPy · scikit-learn · statsmodels · Matplotlib · Excel 
 
 - [Canadian Consumer Credit Share Forecasting](https://github.com/PrabaseelanV/Canadian-Consumer-Credit-Forecasting)
 - [Market-Neutral Portfolio Construction & Risk Analysis](https://github.com/PrabaseelanV/Market-Neutral-Portfolio-Risk-Analysis)
-- Earnings Announcement Event Study
+- [Earnings Announcement Event Study](https://github.com/PrabaseelanV/Earnings-Announcement-Event-Study)
 - [Derivatives & Foreign Exchange Risk Management](https://github.com/PrabaseelanV/Derivatives-Foreign-Exchange-Risk-Management)
 - Airline Customer Satisfaction Analytics
 
